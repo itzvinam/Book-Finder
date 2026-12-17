@@ -1,0 +1,7 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Local stuff that should never be committed
+.env
+*.log
